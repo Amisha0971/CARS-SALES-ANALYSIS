@@ -130,5 +130,6 @@ Figures are based on the dataset provided.
 
 ## 👩‍💻 Author
 
-**Amisha Ninawe** – Data Analyst (Fresher)
-[LinkedIn](https://www.linkedin.com/in/amisha-ninawe/) | [GitHub](https://github.com/Amisha0971)
+**Amisha Ninawe**  
+ Data Analyst | SQL | Power BI| Tableau | Python | Excel  
+⭐ Feel free to star this repository if you find it useful!
