@@ -54,7 +54,7 @@ The data is in [View Dataset](https://github.com/Amisha0971/CARS-SALES-ANALYSIS-
 5. Combined everything into one dashboard
 6. Formatted the dashboard with a dark theme and icons
 
-The Tableau workbook is here: [Car_Sales_Analysis_Tableau_Project.twbx](Car_Sales_Analysis_Tableau_Project.twbx)
+The Tableau workbook is here: [Car_Sales_Analysis_Tableau_Project.twbx](https://github.com/Amisha0971/CARS-SALES-ANALYSIS-TABLEAU-PROJECT/blob/main/Car_Sales%20Analysis%20Tableau%20Project.twbx)
 
 ---
 
