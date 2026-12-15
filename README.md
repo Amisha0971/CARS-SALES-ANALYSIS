@@ -41,7 +41,7 @@ I built this project to learn Tableau by building a complete dashboard from a bu
 | Key columns | Date, Company, Model, Body Style, Color, Engine, Transmission, Price ($), Dealer_Region, Gender, Annual Income |
 | Categories | 30 companies, 5 body styles, 3 colours, 7 dealer regions |
 
-The data is in [[View Dataset](./Car Sales Data.xlsx )](https://github.com/Amisha0971/CARS-SALES-ANALYSIS-TABLEAU-PROJECT/blob/main/Car%20Sales%20Data.xlsx). Because the data ends on 31 Dec 2021, "YTD" here means the full year 2021, compared with the full year 2020.
+The data is in https://github.com/Amisha0971/CARS-SALES-ANALYSIS-TABLEAU-PROJECT/blob/main/Car%20Sales%20Data.xlsx. Because the data ends on 31 Dec 2021, "YTD" here means the full year 2021, compared with the full year 2020.
 
 ---
 
