@@ -80,7 +80,7 @@ The same approach is used for **Cars Sold** (counting `[Car_id]` instead of summ
 
 ## 📊 Dashboard
 
-[car sales dashboard.png](https://github.com/Amisha0971/CARS-SALES-ANALYSIS-TABLEAU-PROJECT/blob/main/Car%20Sales%20Analysis%20Dashboard.png))
+[car sales dashboard.png](https://github.com/Amisha0971/CARS-SALES-ANALYSIS-TABLEAU-PROJECT/blob/main/Car%20Sales%20Analysis%20Dashboard.png)
 
 **KPIs**
 
